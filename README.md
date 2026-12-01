@@ -82,6 +82,11 @@ The issue with the original code for step 2 was that the muskrat was moving usin
 
 For my final I am doing the 2D option! In class today I was able to make some of the game objects for the items that the player can kick. I also started to add a new tilemap to create the background environment.
 
+### W10
+Diagram!:
+<img width="1645" height="1373" alt="IMG_C5957CEA29EF-1" src="https://github.com/user-attachments/assets/8f39b20a-4a7c-4476-8d3c-d5b788c27784" />
+
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
