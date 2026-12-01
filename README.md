@@ -86,6 +86,8 @@ For my final I am doing the 2D option! In class today I was able to make some of
 Diagram!:
 <img width="1645" height="1373" alt="IMG_C5957CEA29EF-1" src="https://github.com/user-attachments/assets/8f39b20a-4a7c-4476-8d3c-d5b788c27784" />
 
+During class I was able to get the mechanic where the items go flying when kicked to work!
+
 
 ## Open-Source Assets
 ### W1
